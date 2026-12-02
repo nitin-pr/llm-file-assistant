@@ -114,7 +114,9 @@ explain it to the user instead of crashing.
 
 ## Demo video
 
-A 2-3 minute screen recording showing:
+[Watch the demo](https://drive.google.com/file/d/1cGRMmbJ4roZY1kwW4B1QFP2z3WANGy3r/view?usp=drive_link)
+
+A screen recording showing:
 
 1. Running `python llm_file_assistant.py "Read all resumes in the resumes folder"`
    and pointing out the `[tool call]` / `[tool result]` lines.
