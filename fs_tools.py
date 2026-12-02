@@ -14,6 +14,7 @@ SUPPORTED_EXTENSIONS = {".pdf", ".txt", ".docx"}
 
 
 def _error(message: str) -> dict:
+    """Shared failure shape every public function returns instead of raising."""
     return {"success": False, "error": message}
 
 
@@ -22,9 +23,12 @@ def _read_txt(path: Path) -> str:
 
 
 def _read_pdf(path: Path) -> str:
+    # Imported lazily so importing fs_tools doesn't require pypdf/python-docx
+    # unless a .pdf/.docx file is actually read.
     from pypdf import PdfReader
 
     reader = PdfReader(str(path))
+    # extract_text() can return None for an image-only/unparsable page.
     return "\n".join(page.extract_text() or "" for page in reader.pages)
 
 
@@ -44,6 +48,8 @@ def read_file(filepath: str) -> dict:
     """
     path = Path(filepath)
 
+    # Check existence/type/extension up front so callers get a clear reason
+    # for failure instead of a raw exception from the underlying parser.
     if not path.exists():
         return _error(f"File not found: {filepath}")
     if not path.is_file():
@@ -59,6 +65,7 @@ def read_file(filepath: str) -> dict:
     try:
         content = readers[extension](path)
     except Exception as exc:
+        # Covers corrupt/password-protected files, parser errors, etc.
         return _error(f"Failed to read '{filepath}': {exc}")
 
     stat = path.stat()
@@ -83,11 +90,14 @@ def list_files(directory: str, extension: Optional[str] = None) -> list:
     """
     path = Path(directory)
 
+    # Returned as a single-item list (not a bare dict) so the return type
+    # stays "list of dicts" either way, which keeps callers simple.
     if not path.exists():
         return [_error(f"Directory not found: {directory}")]
     if not path.is_dir():
         return [_error(f"Not a directory: {directory}")]
 
+    # Normalize "txt" and ".txt" to the same thing.
     if extension and not extension.startswith("."):
         extension = f".{extension}"
 
@@ -118,6 +128,7 @@ def write_file(filepath: str, content: str) -> dict:
     """
     path = Path(filepath)
     try:
+        # exist_ok=True so writing to an already-existing directory doesn't error.
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
     except Exception as exc:
@@ -137,6 +148,8 @@ def search_in_file(filepath: str, keyword: str, context_chars: int = 60) -> dict
     "matches": [{"line_number": int, "context": str}, ...]} or
     {"success": False, "error": "..."} on failure (e.g. unreadable file).
     """
+    # Reuse read_file so search works across .txt/.pdf/.docx uniformly and
+    # inherits the same error handling (missing file, unsupported type, etc.)
     read_result = read_file(filepath)
     if not read_result["success"]:
         return read_result
@@ -148,6 +161,8 @@ def search_in_file(filepath: str, keyword: str, context_chars: int = 60) -> dict
     for line_number, line in enumerate(content.splitlines(), start=1):
         line_lower = line.lower()
         start = 0
+        # Walk all occurrences on the line, not just the first, advancing
+        # past each match so overlapping/repeated keywords are all found.
         while True:
             idx = line_lower.find(keyword_lower, start)
             if idx == -1:
