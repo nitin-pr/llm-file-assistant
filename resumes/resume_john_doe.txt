@@ -1,0 +1,23 @@
+JOHN DOE
+Backend Software Engineer
+john.doe@example.com | (555) 123-4567 | Austin, TX
+
+SUMMARY
+Backend engineer with 6 years of experience building scalable APIs and data
+pipelines. Strong focus on Python, distributed systems, and developer tooling.
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, Git
+
+EXPERIENCE
+Senior Backend Engineer, Northbridge Data — 2021-Present
+- Led migration of a monolithic Python service to a set of FastAPI microservices.
+- Designed a Python-based ETL pipeline processing 2M+ records/day.
+- Mentored 3 junior engineers on Python best practices and testing.
+
+Backend Engineer, Vellum Systems — 2018-2021
+- Built REST APIs in Python/Django serving 500K daily active users.
+- Automated deployment pipelines with Python scripts and Jenkins.
+
+EDUCATION
+B.S. Computer Science, University of Texas at Austin — 2018

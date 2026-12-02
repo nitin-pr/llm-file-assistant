@@ -1,0 +1,22 @@
+WEI CHEN
+Mobile Engineer (iOS)
+wei.chen@example.com | (555) 567-8901 | San Francisco, CA
+
+SUMMARY
+iOS engineer with 5 years of experience building consumer mobile apps used by
+millions of users.
+
+SKILLS
+Swift, SwiftUI, Objective-C, Xcode, Combine, REST APIs, Fastlane
+
+EXPERIENCE
+Senior iOS Engineer, Tideline Apps — 2021-Present
+- Rebuilt flagship app's onboarding flow in SwiftUI, boosting activation by 18%.
+- Set up Fastlane-based release automation for weekly App Store releases.
+
+iOS Engineer, Northstar Mobile — 2018-2021
+- Developed features in Swift and Objective-C for a 4.8-star rated app.
+- Integrated REST APIs and Combine for reactive data flows.
+
+EDUCATION
+B.S. Computer Science, UC San Diego — 2018

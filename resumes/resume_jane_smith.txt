@@ -1,0 +1,22 @@
+JANE SMITH
+Frontend Developer
+jane.smith@example.com | (555) 234-5678 | Seattle, WA
+
+SUMMARY
+Frontend developer with 5 years of experience crafting accessible, performant
+web applications using modern JavaScript frameworks.
+
+SKILLS
+JavaScript, TypeScript, React, Next.js, CSS, HTML, Figma, Jest
+
+EXPERIENCE
+Senior Frontend Developer, Lumen Retail — 2020-Present
+- Rebuilt checkout flow in React/TypeScript, cutting load time by 40%.
+- Introduced a component library adopted across 4 product teams.
+
+Frontend Developer, Brightside Media — 2017-2020
+- Implemented responsive layouts and animations with CSS and JavaScript.
+- Collaborated with designers to ship pixel-perfect UI in React.
+
+EDUCATION
+B.A. Design & Computer Science, University of Washington — 2017

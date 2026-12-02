@@ -1,0 +1,22 @@
+AMARA OKAFOR
+QA Automation Engineer
+amara.okafor@example.com | (555) 678-9012 | Atlanta, GA
+
+SUMMARY
+QA automation engineer with 6 years of experience building test frameworks in
+Python and Java for web and API testing.
+
+SKILLS
+Python, pytest, Selenium, Java, Postman, Jenkins, SQL
+
+EXPERIENCE
+Senior QA Automation Engineer, Beacon Financial — 2020-Present
+- Built a Python/pytest framework covering 300+ API and UI test cases.
+- Reduced regression testing time from 2 days to 3 hours via parallelization.
+
+QA Engineer, Marlowe Systems — 2017-2020
+- Wrote automated test suites in Java and Selenium for web applications.
+- Collaborated with developers to triage and reproduce production bugs.
+
+EDUCATION
+B.S. Information Technology, Georgia State University — 2017

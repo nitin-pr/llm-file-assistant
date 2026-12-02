@@ -1,0 +1,22 @@
+PRIYA SHARMA
+DevOps Engineer
+priya.sharma@example.com | (555) 456-7890 | Remote
+
+SUMMARY
+DevOps engineer with 7 years of experience automating infrastructure and CI/CD
+for cloud-native platforms.
+
+SKILLS
+Terraform, Kubernetes, AWS, GCP, Bash, Go, Prometheus, Grafana
+
+EXPERIENCE
+Lead DevOps Engineer, Ridgeline Cloud — 2020-Present
+- Designed multi-region Kubernetes infrastructure on AWS using Terraform.
+- Built observability stack with Prometheus and Grafana for 50+ services.
+
+DevOps Engineer, Castle Peak Software — 2017-2020
+- Automated CI/CD pipelines with Jenkins and Bash scripting.
+- Managed on-call rotations and incident response for production systems.
+
+EDUCATION
+B.S. Computer Engineering, Georgia Institute of Technology — 2017

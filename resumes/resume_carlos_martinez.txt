@@ -1,0 +1,22 @@
+CARLOS MARTINEZ
+Data Scientist
+carlos.martinez@example.com | (555) 345-6789 | Chicago, IL
+
+SUMMARY
+Data scientist with 4 years of experience applying Python-based machine
+learning to marketing and churn-prediction problems.
+
+SKILLS
+Python, pandas, scikit-learn, PyTorch, SQL, Airflow, Tableau
+
+EXPERIENCE
+Data Scientist, Harborview Analytics — 2021-Present
+- Built churn-prediction models in Python (scikit-learn) improving retention by 12%.
+- Automated weekly reporting pipelines using Python and Airflow.
+
+Data Analyst, Fieldstone Retail — 2019-2021
+- Wrote Python and SQL scripts to analyze customer purchasing patterns.
+- Presented insights to leadership using Tableau dashboards.
+
+EDUCATION
+M.S. Data Science, University of Illinois Chicago — 2019
